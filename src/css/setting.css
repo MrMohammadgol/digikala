@@ -26,10 +26,10 @@ body {
 }
 @font-face {
   font-family: yekan-digi;
-  src: url(../fonts/font-digikala/IRANYekanWeb-Medium.eot),
-    url(../fonts/font-digikala/IRANYekanWeb-Medium.ttf),
-    url(../fonts/font-digikala/IRANYekanWeb-Medium.woff),
-    url(../fonts/font-digikala/IRANYekanWeb-Medium.woff2);
+  src: url(/fonts/font-digikala/IRANYekanWeb-Medium.eot),
+    url(/fonts/font-digikala/IRANYekanWeb-Medium.ttf),
+    url(/fonts/font-digikala/IRANYekanWeb-Medium.woff),
+    url(/fonts/font-digikala/IRANYekanWeb-Medium.woff2);
 }
 .swiper-button-prev,
 .swiper-rtl .swiper-button-next {
