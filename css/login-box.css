@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.login {
+  width: 400px;
+  height: 480px;
+  .login-box {
+    width: 100%;
+    height: 100%;
+    padding: 32px;
+    box-sizing: border-box;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    .login-box-top {
+      position: relative;
+      margin: 0 0 12px;
+
+      .login-box-top-logo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        img {
+          width: 100px;
+          height: 70px;
+        }
+      }
+      .login-box-top-back {
+        position: absolute;
+        right: 0;
+        top: 20px;
+      }
+    }
+    .login-box-bottom {
+      margin-top: 19px;
+      text-align: right;
+
+      h1 {
+        margin-top: 5px;
+        font-family: var(--font);
+        font-size: 19px;
+        font-weight: 700;
+        color: #0c0c0c;
+        margin-top: 16px;
+      }
+      .login-box-bottom-hi {
+        margin-top: 16px;
+        color: #3f4064;
+        font-size: 12px;
+        width: 100%;
+        line-height: 26px;
+        height: 26px;
+        font-family: var(--font);
+      }
+      .login-box-bottom-mobile-email {
+        margin-bottom: 16px;
+        color: #3f4064;
+        font-size: 12px;
+        line-height: 26px;
+        width: 100%;
+        height: 26px;
+        font-family: var(--font);
+      }
+
+      form {
+        width: 100%;
+        height: 154px;
+        .login-box-bottom-input {
+          width: 100%;
+          height: 74px;
+          .login-box-bottom-input-box {
+            width: 100%;
+            height: 48px;
+            box-sizing: border-box;
+            padding: 0 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid #d32f2f;
+            border-radius: 8px;
+            .login-box-bottom-input-box-text {
+              width: 100%;
+              height: 100%;
+              input {
+                width: 100%;
+                height: 100%;
+                padding: 8px;
+                text-align: right;
+                border: none;
+                outline: none;
+                caret-color: #19bfd3;
+                font-size: 15px;
+              }
+            }
+          }
+          .login-box-bottom-input-placeholder {
+            width: 100%;
+            height: 26px;
+            color: #b2001a;
+            font-size: 12px;
+            padding-top: 5px;
+            font-family: var(--font);
+            font-weight: 400;
+          }
+        }
+        .login-box-bottom-btn {
+          width: 100%;
+          height: 48px;
+          background-color: #ef4056;
+          box-sizing: border-box;
+          cursor: pointer;
+          margin-top: 32px;
+          padding: 12px 16px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 8px;
+          border-color: #ef4056;
+
+          .login-box-bottom-btn-text {
+            display: flex;
+            color: whitesmoke;
+            font-size: 15px;
+            font-weight: 700;
+            font-weight: bolder;
+            font-family: var(--font);
+          }
+        }
+      }
+    }
+    .login-box-footer {
+      width: 100%;
+      height: 23px;
+      direction: rtl;
+      font-size: 10px;
+      font-weight: 500;
+      margin: 19px 0 0;
+      box-sizing: border-box;
+      color: #3f4064;
+      font-family: var(--font);
+      .login-box-footer-text {
+        text-decoration: none;
+        color: #008eb2;
+        margin: 0 2px;
+        box-sizing: border-box;
+        font-size: 11px;
+        font-family: var(--font);
+      }
+    }
+  }
+}
+
+@font-face {
+  font-family: yekan-digi;
+  src: url(../fonts/font-digikala/IRANYekanWeb-Medium.eot),
+    url(../fonts/font-digikala/IRANYekanWeb-Medium.ttf),
+    url(../fonts/font-digikala/IRANYekanWeb-Medium.woff),
+    url(../fonts/font-digikala/IRANYekanWeb-Medium.woff2);
+}
+:root {
+  --font: yekan-digi;
+}
