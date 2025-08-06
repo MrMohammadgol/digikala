@@ -50,9 +50,9 @@ body {
 }
 @font-face {
   font-family: b-nazanin;
-  src: url(../fonts/b-nazanin/BNazanin.eot),
-    url(../fonts/b-nazanin/BNazanin.ttf), url(../fonts/b-nazanin/BNazanin.woff),
-    url(../fonts/b-nazanin/BNazanin.woff2);
+  src: url(/fonts/b-nazanin/BNazanin.eot),
+    url(/fonts/b-nazanin/BNazanin.ttf), url(/fonts/b-nazanin/BNazanin.woff),
+    url(/fonts/b-nazanin/BNazanin.woff);
 }
 .border-radius-16 {
   border-radius: 0 16px 16px 0;
