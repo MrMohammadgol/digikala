@@ -214,6 +214,11 @@
                 height: 18px;
                 margin-left: 4px;
               }
+              p{
+                font-family: var(--font);
+                font-size: 14px;
+                font-weight: 700;
+              }
             }
           }
           .header-bottom-center-menu-nav-items-link-line {
